@@ -1,0 +1,15 @@
+# To update the version of cipd in this repository, update the
+# instance or tag below for each platform, then run:
+#
+# $ cipd export -root . -ensure-file siso.ensure
+
+$ResolvedVersions siso.versions
+
+@subdir linux-x86
+build/siso/linux-amd64 git_revision:e1e6b655eeb5da6f764ea736e9f5b1dbbd2859d6
+
+@subdir linux-arm64
+build/siso/linux-arm64 git_revision:e1e6b655eeb5da6f764ea736e9f5b1dbbd2859d6
+
+@subdir darwin-x86
+build/siso/mac-amd64 git_revision:e1e6b655eeb5da6f764ea736e9f5b1dbbd2859d6
