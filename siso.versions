@@ -2,13 +2,13 @@
 # Do not modify manually. All changes will be overwritten.
 
 build/siso/linux-amd64
-	git_revision:b5065dd9c50f2ebc6d108665ca28ffaff2964151
-	mS4crkwhezgU0xc8Hxj394OGFRX4PlA0ufCPierBHCsC
+	git_revision:e5e464d368b40b19a9f6315b8fd2d8bd2d8ab668
+	yjkhQjZxRFLvxv3crE21tLU9BbRQ68cPRgB7-HYRw9MC
 
 build/siso/linux-arm64
-	git_revision:b5065dd9c50f2ebc6d108665ca28ffaff2964151
-	GxHXLIga4BviXodjj3NYA2wMD23vnjzLVGzussX7T6IC
+	git_revision:e5e464d368b40b19a9f6315b8fd2d8bd2d8ab668
+	Jb_yXBloLn7PEVYyF7UIpjcjpWUDbNAf9bOulXQCg94C
 
 build/siso/mac-amd64
-	git_revision:b5065dd9c50f2ebc6d108665ca28ffaff2964151
-	9JVNiywp19LhbWqM3_Mj5OyayTKYT7evxASHBOfsUu0C
+	git_revision:e5e464d368b40b19a9f6315b8fd2d8bd2d8ab668
+	B5PUufHCbDvMyZMZXCOYbtbulWmDcZ51loiiqmyLYiYC
