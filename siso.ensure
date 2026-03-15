@@ -6,10 +6,10 @@
 $ResolvedVersions siso.versions
 
 @subdir linux-x86
-build/siso/linux-amd64 git_revision:d72ba5a78a25c9c442453bd91bab409652455df6
+build/siso/linux-amd64 git_revision:d472a93b281615d6cc21d9bdb410179aae620eb6
 
 @subdir linux-arm64
-build/siso/linux-arm64 git_revision:d72ba5a78a25c9c442453bd91bab409652455df6
+build/siso/linux-arm64 git_revision:d472a93b281615d6cc21d9bdb410179aae620eb6
 
 @subdir darwin-x86
-build/siso/mac-amd64 git_revision:d72ba5a78a25c9c442453bd91bab409652455df6
+build/siso/mac-amd64 git_revision:d472a93b281615d6cc21d9bdb410179aae620eb6
