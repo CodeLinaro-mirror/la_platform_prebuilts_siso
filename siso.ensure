@@ -7,10 +7,10 @@ $ResolvedVersions siso.versions
 $VerifiedPlatform linux-amd64 linux-arm64 mac-amd64
 
 @subdir linux-x86
-build/siso/linux-amd64 git_revision:641f2328f0ad93677a3754329db1090eaf1644b8
+build/siso/linux-amd64 git_revision:0c4754add8e65548d413d47c39e640069f1fc5ee
 
 @subdir linux-arm64
-build/siso/linux-arm64 git_revision:641f2328f0ad93677a3754329db1090eaf1644b8
+build/siso/linux-arm64 git_revision:0c4754add8e65548d413d47c39e640069f1fc5ee
 
 @subdir darwin-x86
-build/siso/mac-amd64 git_revision:641f2328f0ad93677a3754329db1090eaf1644b8
+build/siso/mac-amd64 git_revision:0c4754add8e65548d413d47c39e640069f1fc5ee
