@@ -9,6 +9,9 @@ $VerifiedPlatform linux-amd64 linux-arm64 mac-amd64
 @subdir linux-x86
 build/siso/linux-amd64 git_revision:da6dab06f07af293f3695730868206f97c257661
 
+@subdir linux-x86
+build/siso-tap/linux-amd64 git_revision:af71cca53c32559e92b659668fd7a787a54e24ab
+
 @subdir linux-arm64
 build/siso/linux-arm64 git_revision:da6dab06f07af293f3695730868206f97c257661
 
